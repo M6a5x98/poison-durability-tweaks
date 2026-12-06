@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "poison-durability-tweaks",
+  "version": "${version}",
+  "name": "Poison's Durability Tweaks",
+  "description": "A mod that remove durability of enchanted items",
+  "authors": ["Poison6598"],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/poison-durability-tweaks/icon.png",
+  "environment": "*",
+  "entrypoints": {},
+  "mixins": ["poison-durability-tweaks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  }
+}
