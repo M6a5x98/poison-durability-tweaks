@@ -2,7 +2,7 @@
 
 A Fabric mod that disables durability for enchanted items in Minecraft, allowing you to use enchanted gear without worrying about it wearing down over time!
 
-![Icon](assets/poison-durability-tweaks/icon.png)
+![Icon](src/main/resources/assets/poison-durability-tweaks/icon.png)
 
 ## Description
 
