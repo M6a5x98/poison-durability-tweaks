@@ -37,7 +37,7 @@ Use a mod loader manager like [Modrinth](https://modrinth.com) to automatically 
 
 ### Method 2: Manual Installation
 
-1. Download the latest `.jar` file from the Releases page
+1. Download the latest `.jar` file from the [Modrinth page](https://modrinth.com/mod/poisons-durability-tweaks))
 2. Place the file in your `<Minecraft directory>/mods/` folder
 3. Launch Minecraft and start playing!
 
